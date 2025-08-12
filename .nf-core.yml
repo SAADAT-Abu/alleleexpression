@@ -1,0 +1,18 @@
+repository_type: pipeline
+
+nf_core_version: 3.3.1
+
+lint: {}
+
+template:
+  org: nf-core
+  name: alleleexpression
+  description: Alleleexpression is a nf-core pipeline for allele-specific expression
+    (ASE) analysis using STAR-WASP for alignment, UMI-tools for deduplication, and
+    phaser for haplotype phasing and ASE detection.
+  author: Abu Saadat
+  version: 1.0.0dev
+  force: true
+  outdir: .
+  skip_features: []
+  is_nfcore: true
